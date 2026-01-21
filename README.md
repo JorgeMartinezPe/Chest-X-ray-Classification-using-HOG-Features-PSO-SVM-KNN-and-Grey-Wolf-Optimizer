@@ -1,0 +1,2 @@
+# Chest-X-ray-Classification-using-HOG-Features-PSO-SVM-KNN-and-Grey-Wolf-Optimizer
+This project implements a machine learning pipeline for classifying chest X-ray images as Normal or Pneumonia.  The system combines image preprocessing, feature extraction using Histogram of Oriented Gradients (HOG),  and classification with SVM or KNN, enhanced by feature selection through the Grey Wolf Optimizer (GWO).
